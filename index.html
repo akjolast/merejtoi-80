@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Елимес анамыздың 80 жас мерейтойы — Шақыру</title>
+<meta name="description" content="Аяулы Елимес анамыздың 80 жас мерейтойына шақырамыз! 19 шілде 2026, 14:00, El Plaza мейрамханасы, Астана.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF5E9;
+    --cream-2:#F6EEDD;
+    --gold:#B08D3E;
+    --gold-light:#D6BC7A;
+    --gold-deep:#8C6D2A;
+    --burgundy:#6E1D2C;
+    --burgundy-deep:#521320;
+    --ink:#4A3B2A;
+    --rose:#E8C4B8;
+    --rose-soft:#F3DED6;
+    --shadow:0 18px 50px rgba(110,29,44,.10);
+    --radius:22px;
+    --font-serif:'Cormorant',Georgia,serif;
+    --font-script:'Caveat',cursive;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--font-serif);
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 600px at 110% -5%, rgba(214,188,122,.22), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, rgba(232,196,184,.28), transparent 55%),
+      radial-gradient(1000px 700px at 50% 115%, rgba(176,141,62,.14), transparent 60%),
+      linear-gradient(180deg,#FDF9F0 0%, var(--cream) 45%, #F7EFDF 100%);
+    min-height:100dvh;
+    overflow-x:hidden;
+    font-size:18px;
+    line-height:1.6;
+  }
+
+  /* ---------- decorative layers ---------- */
+  .petals{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+  .petal{
+    position:absolute;top:-6vh;
+    width:16px;height:16px;
+    background:radial-gradient(circle at 35% 30%, #F7E3DB 0%, var(--rose) 55%, #DDA795 100%);
+    border-radius:60% 40% 55% 45% / 55% 60% 40% 45%;
+    opacity:.7;
+    animation:fall linear infinite;
+  }
+  .petal:nth-child(3n){background:radial-gradient(circle at 35% 30%, #F2E5C8 0%, var(--gold-light) 60%, var(--gold) 100%);opacity:.5}
+  @keyframes fall{
+    0%{transform:translateY(-8vh) translateX(0) rotate(0deg)}
+    25%{transform:translateY(28vh) translateX(4vw) rotate(140deg)}
+    50%{transform:translateY(55vh) translateX(-3vw) rotate(260deg)}
+    75%{transform:translateY(80vh) translateX(3vw) rotate(380deg)}
+    100%{transform:translateY(112vh) translateX(-2vw) rotate(520deg)}
+  }
+  .sparkle{
+    position:absolute;width:5px;height:5px;border-radius:50%;
+    background:radial-gradient(circle,#FFF6DC 0%, var(--gold-light) 60%, transparent 100%);
+    animation:twinkle 3.4s ease-in-out infinite;
+  }
+  @keyframes twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:.95;transform:scale(1.25)}}
+
+  .corner{position:fixed;z-index:2;pointer-events:none}
+  .corner.tl{top:-10px;left:-10px;width:min(38vw,330px)}
+  .corner.br{bottom:-10px;right:-10px;width:min(38vw,330px);transform:rotate(180deg)}
+  .corner.tr{top:-8px;right:-8px;width:min(26vw,220px);transform:scaleX(-1);opacity:.92}
+  .corner.bl{bottom:-8px;left:-8px;width:min(26vw,220px);transform:scaleY(-1);opacity:.92}
+
+  /* ---------- layout ---------- */
+  .page{position:relative;z-index:5;max-width:760px;margin:0 auto;padding:56px 22px 80px;text-align:center}
+
+  .card{
+    background:linear-gradient(180deg, rgba(255,253,247,.86), rgba(251,245,233,.78));
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+    border:1px solid rgba(176,141,62,.28);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:44px 30px 48px;
+    position:relative;
+  }
+  .card::before{
+    content:"";position:absolute;inset:12px;border-radius:calc(var(--radius) - 8px);
+    border:1px solid rgba(176,141,62,.35);pointer-events:none;
+  }
+
+  .garland{width:min(88%,470px);margin:0 auto 6px;display:block}
+
+  /* ---------- typography ---------- */
+  .eyebrow{
+    font-size:clamp(2.4rem,7vw,3.6rem);
+    letter-spacing:.28em;text-transform:uppercase;
+    color:var(--burgundy);font-weight:600;
+    text-indent:.28em;
+  }
+  .script{font-family:var(--font-script);color:var(--gold-deep);font-weight:600}
+  .subtitle{font-size:clamp(1.6rem,4.6vw,2.2rem);margin-top:6px}
+  .name-line{font-size:clamp(1.25rem,3.6vw,1.5rem);margin-top:34px;color:var(--ink)}
+  .name{
+    font-family:var(--font-script);
+    font-size:clamp(2.3rem,6vw,3.1rem);
+    color:var(--burgundy);font-weight:700;
+    padding:0 .18em;
+  }
+  .invite-word{
+    font-family:var(--font-script);
+    font-size:clamp(2rem,5.4vw,2.7rem);
+    color:var(--gold-deep);font-weight:700;display:block;margin-top:14px;
+  }
+  .shout{
+    font-size:clamp(1.9rem,5.6vw,2.8rem);
+    color:var(--burgundy);letter-spacing:.12em;font-weight:700;text-transform:uppercase;
+    margin-top:2px;text-indent:.12em;
+  }
+
+  .big80{
+    display:flex;align-items:baseline;justify-content:center;gap:14px;
+    margin:44px 0 8px;line-height:1;position:relative;
+  }
+  .num80{
+    font-size:clamp(6.5rem,22vw,11rem);font-weight:700;
+    background:linear-gradient(115deg,#8C6D2A 0%,#D6BC7A 22%,#F4E4B6 40%,#B08D3E 58%,#F0DCA8 76%,#8C6D2A 100%);
+    background-size:220% auto;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:shimmer 5.5s ease-in-out infinite;
+    filter:drop-shadow(0 6px 18px rgba(140,109,42,.35));
+  }
+  @keyframes shimmer{0%,100%{background-position:0% center}50%{background-position:100% center}}
+  .zhas{
+    font-family:var(--font-script);
+    font-size:clamp(3rem,9vw,5rem);
+    color:var(--burgundy);font-weight:700;text-align:left;line-height:.9;
+  }
+  .zhas small{display:block;font-size:.42em;color:var(--gold-deep);margin-top:8px}
+  .bloom80{position:absolute;width:clamp(46px,10vw,72px);pointer-events:none;opacity:.95}
+  .bloom80.l{left:clamp(-6px,2vw,30px);bottom:-6px;transform:rotate(-14deg)}
+  .bloom80.r{right:clamp(-6px,2vw,30px);top:-14px;transform:rotate(16deg) scaleX(-1)}
+
+  .body-text{max-width:540px;margin:26px auto 0;font-size:clamp(1.1rem,3vw,1.3rem);color:var(--ink)}
+  .body-text + .body-text{margin-top:18px;font-size:clamp(1rem,2.7vw,1.15rem);color:#6b5a44}
+
+  .divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:36px auto}
+  .divider .line{height:1px;width:min(120px,26vw);background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .divider svg{flex:none}
+
+  /* ---------- countdown ---------- */
+  .count-label{
+    font-size:.95rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep);
+    margin-bottom:18px;text-indent:.3em;
+  }
+  .countdown{display:flex;justify-content:center;gap:clamp(10px,3vw,22px);flex-wrap:wrap}
+  .count-cell{
+    min-width:86px;padding:16px 10px 12px;
+    background:linear-gradient(180deg,#FFFDF6,#F4EAD3);
+    border:1px solid rgba(176,141,62,.4);border-radius:16px;
+    box-shadow:0 10px 24px rgba(110,29,44,.08);
+  }
+  .count-cell b{
+    display:block;font-size:clamp(2rem,6vw,2.6rem);font-weight:700;color:var(--burgundy);
+    font-variant-numeric:tabular-nums;line-height:1.05;
+  }
+  .count-cell span{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+
+  /* ---------- details ---------- */
+  .details{margin-top:14px;display:grid;gap:16px;text-align:left}
+  .detail{
+    display:flex;align-items:center;gap:18px;
+    background:linear-gradient(180deg,#FFFDF6,#F7EFDD);
+    border:1px solid rgba(176,141,62,.35);
+    border-radius:18px;padding:18px 22px;
+    box-shadow:0 8px 22px rgba(110,29,44,.07);
+    transition:transform .25s ease, box-shadow .25s ease;
+    position:relative;overflow:hidden;
+  }
+  .detail::after{
+    content:"";position:absolute;right:-18px;bottom:-22px;width:110px;height:110px;
+    background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g opacity=".16"><ellipse cx="50" cy="24" rx="21" ry="17" fill="%23D99F8B"/><ellipse cx="74" cy="42" rx="21" ry="17" fill="%23D99F8B" transform="rotate(72 74 42)"/><ellipse cx="65" cy="72" rx="21" ry="17" fill="%23D99F8B" transform="rotate(144 65 72)"/><ellipse cx="35" cy="72" rx="21" ry="17" fill="%23D99F8B" transform="rotate(216 35 72)"/><ellipse cx="26" cy="42" rx="21" ry="17" fill="%23D99F8B" transform="rotate(288 26 42)"/><circle cx="50" cy="50" r="28" fill="%23E8C4B8"/><circle cx="50" cy="50" r="16" fill="%23F3DED6"/></g></svg>');
+    background-size:contain;background-repeat:no-repeat;pointer-events:none;
+  }
+  .detail:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(110,29,44,.12)}
+  .detail .ic{
+    flex:none;width:52px;height:52px;border-radius:14px;
+    display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--burgundy),var(--burgundy-deep));
+    box-shadow:0 6px 16px rgba(82,19,32,.3);
+  }
+  .detail .ic svg{width:26px;height:26px;stroke:#F4E4B6}
+  .detail .lbl{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep)}
+  .detail .val{font-size:clamp(1.2rem,3.4vw,1.45rem);font-weight:700;color:var(--burgundy)}
+  .detail .sub{font-size:1rem;color:#6b5a44}
+  .map-link{
+    display:inline-flex;align-items:center;gap:6px;margin-top:4px;
+    font-size:.95rem;color:var(--gold-deep);text-decoration:none;border-bottom:1px dashed var(--gold);
+    cursor:pointer;transition:color .2s ease;position:relative;z-index:1;
+  }
+  .map-link:hover{color:var(--burgundy)}
+  .map-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+  /* ---------- quote medallion ---------- */
+  .medallion-wrap{position:relative;max-width:340px;margin:52px auto 0}
+  .medallion{
+    padding:38px 30px;border-radius:50%;
+    aspect-ratio:1/1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;
+    background:radial-gradient(circle at 50% 32%, #FFFDF4 0%, #F6EBD2 70%, #EEDFBE 100%);
+    border:1.5px solid rgba(176,141,62,.5);
+    box-shadow:inset 0 0 0 8px rgba(255,253,244,.75), inset 0 0 0 9px rgba(176,141,62,.35), 0 16px 40px rgba(110,29,44,.12);
+  }
+  .medallion p{
+    font-family:var(--font-script);
+    font-size:clamp(1.5rem,4.4vw,1.85rem);
+    color:var(--burgundy);font-weight:600;line-height:1.35;
+  }
+  .sprig{position:absolute;width:120px;top:50%;pointer-events:none;z-index:1}
+  .sprig.left{left:-72px;transform:translateY(-50%) rotate(-14deg)}
+  .sprig.right{right:-72px;transform:translateY(-50%) rotate(14deg) scaleX(-1)}
+
+  .footer{margin-top:52px}
+  .footer .script{font-size:clamp(2rem,5.4vw,2.6rem)}
+  .footer .from{font-size:1.1rem;letter-spacing:.16em;color:var(--ink);margin-top:2px}
+  .footer-flowers{width:min(70%,340px);margin:18px auto 0;display:block;opacity:.95}
+
+  /* ---------- music button ---------- */
+  .music-btn{
+    position:fixed;right:20px;bottom:20px;z-index:50;
+    width:60px;height:60px;border-radius:50%;border:1.5px solid rgba(244,228,182,.6);
+    background:linear-gradient(145deg,var(--burgundy),var(--burgundy-deep));
+    box-shadow:0 10px 26px rgba(82,19,32,.4);
+    display:grid;place-items:center;cursor:pointer;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .music-btn:hover{transform:scale(1.07)}
+  .music-btn:active{transform:scale(.96)}
+  .music-btn:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px}
+  .music-btn svg{width:26px;height:26px;stroke:#F4E4B6;fill:none}
+  .music-btn.playing{animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 10px 26px rgba(82,19,32,.4)}50%{box-shadow:0 10px 26px rgba(82,19,32,.4),0 0 0 12px rgba(176,141,62,.12)}}
+  .music-hint{
+    position:fixed;right:90px;bottom:34px;z-index:50;
+    font-family:var(--font-script);font-size:1.25rem;color:var(--burgundy);
+    background:rgba(255,253,246,.92);padding:6px 16px;border-radius:999px;
+    border:1px solid rgba(176,141,62,.35);box-shadow:0 6px 18px rgba(110,29,44,.12);
+    animation:hintFloat 2.6s ease-in-out infinite;
+  }
+  @keyframes hintFloat{0%,100%{transform:translateX(0)}50%{transform:translateX(-6px)}}
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease, transform .8s ease}
+  .reveal.shown{opacity:1;transform:none}
+
+  @media (max-width:560px){
+    .card{padding:38px 18px 40px}
+    .corner.tl,.corner.br{width:42vw}
+    .corner.tr,.corner.bl{width:30vw;opacity:.8}
+    .detail{align-items:flex-start}
+    .sprig{width:78px}
+    .sprig.left{left:-26px}
+    .sprig.right{right:-26px}
+    .bloom80.l{left:-4px}
+    .bloom80.r{right:-4px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+    .reveal{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- shared flower symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="rgOuter" cx="38%" cy="32%">
+      <stop offset="0%" stop-color="#FAEBE4"/><stop offset="55%" stop-color="#EEC9BC"/><stop offset="100%" stop-color="#D99F8B"/>
+    </radialGradient>
+    <radialGradient id="rgMid" cx="42%" cy="36%">
+      <stop offset="0%" stop-color="#FBF0E9"/><stop offset="100%" stop-color="#E4B29F"/>
+    </radialGradient>
+    <radialGradient id="rgGold" cx="40%" cy="32%">
+      <stop offset="0%" stop-color="#F7ECCB"/><stop offset="60%" stop-color="#E3CC8F"/><stop offset="100%" stop-color="#C3A254"/>
+    </radialGradient>
+    <linearGradient id="lgLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B7C49A"/><stop offset="100%" stop-color="#8FA06C"/>
+    </linearGradient>
+
+    <!-- пышная роза (100x100) -->
+    <g id="rose">
+      <g fill="url(#rgOuter)">
+        <ellipse cx="50" cy="24" rx="21" ry="17"/>
+        <ellipse cx="74" cy="42" rx="21" ry="17" transform="rotate(72 74 42)"/>
+        <ellipse cx="65" cy="72" rx="21" ry="17" transform="rotate(144 65 72)"/>
+        <ellipse cx="35" cy="72" rx="21" ry="17" transform="rotate(216 35 72)"/>
+        <ellipse cx="26" cy="42" rx="21" ry="17" transform="rotate(288 26 42)"/>
+      </g>
+      <circle cx="50" cy="50" r="30" fill="url(#rgOuter)"/>
+      <circle cx="50" cy="50" r="21" fill="url(#rgMid)"/>
+      <path d="M50 50 a3 3 0 0 1 6 0 a6 6.6 0 0 1 -12 0 a9.5 10.4 0 0 1 19 0 a13 14.3 0 0 1 -26 0"
+            fill="none" stroke="#C98A74" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+    </g>
+
+    <!-- золотой цветок (100x100) -->
+    <g id="goldbloom">
+      <g fill="url(#rgGold)">
+        <ellipse cx="50" cy="27" rx="17" ry="14"/>
+        <ellipse cx="71" cy="43" rx="17" ry="14" transform="rotate(72 71 43)"/>
+        <ellipse cx="63" cy="68" rx="17" ry="14" transform="rotate(144 63 68)"/>
+        <ellipse cx="37" cy="68" rx="17" ry="14" transform="rotate(216 37 68)"/>
+        <ellipse cx="29" cy="43" rx="17" ry="14" transform="rotate(288 29 43)"/>
+      </g>
+      <circle cx="50" cy="50" r="16" fill="#F2E3B8"/>
+      <circle cx="50" cy="50" r="7" fill="#C3A254"/>
+    </g>
+
+    <!-- лист (60x30) -->
+    <g id="leaf">
+      <path d="M0 15 Q 18 -6 45 4 Q 30 26 6 22 Z" fill="url(#lgLeaf)"/>
+      <path d="M4 16 Q 22 10 40 7" stroke="#7B8C58" stroke-width="1.4" fill="none" opacity=".7"/>
+    </g>
+
+    <!-- бутон -->
+    <g id="bud">
+      <ellipse cx="10" cy="12" rx="9" ry="13" fill="url(#rgOuter)"/>
+      <path d="M3 20 Q 10 26 17 20" stroke="#8FA06C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- гипсофила (веточка мелких цветочков) -->
+    <g id="gypso" fill="#FBF7EE">
+      <circle cx="0" cy="0" r="3.2"/><circle cx="10" cy="-7" r="2.6" fill="#F6EFE0"/>
+      <circle cx="-9" cy="-8" r="2.6"/><circle cx="6" cy="9" r="2.2" fill="#F6EFE0"/>
+      <circle cx="-7" cy="8" r="2.2"/><circle cx="1" cy="-13" r="2"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- falling petals + sparkles -->
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<!-- corner bouquets -->
+<svg class="corner tl" viewBox="0 0 330 330" fill="none" aria-hidden="true">
+  <path d="M-10 96 C 66 90, 130 64, 162 -10" stroke="#B08D3E" stroke-width="1.6" opacity=".8"/>
+  <path d="M-10 128 C 86 118, 160 76, 198 -10" stroke="#D6BC7A" stroke-width="1.2" opacity=".7"/>
+  <path d="M-10 160 C 106 148, 186 90, 230 -10" stroke="#B08D3E" stroke-width=".9" opacity=".5"/>
+  <use href="#leaf" transform="translate(120,116) rotate(38) scale(1.15)"/>
+  <use href="#leaf" transform="translate(52,150) rotate(74) scale(1)"/>
+  <use href="#leaf" transform="translate(158,52) rotate(12) scale(.9)"/>
+  <use href="#leaf" transform="translate(18,196) rotate(96) scale(.85)"/>
+  <use href="#leaf" transform="translate(186,96) rotate(50) scale(.75)"/>
+  <use href="#rose" transform="translate(22,22) scale(1.06)"/>
+  <use href="#rose" transform="translate(122,4) scale(.6)"/>
+  <use href="#rose" transform="translate(4,128) scale(.56)"/>
+  <use href="#goldbloom" transform="translate(140,86) scale(.5)"/>
+  <use href="#goldbloom" transform="translate(74,152) scale(.42)"/>
+  <use href="#bud" transform="translate(196,42) rotate(30) scale(1.1)"/>
+  <use href="#bud" transform="translate(40,206) rotate(80)"/>
+  <use href="#gypso" transform="translate(178,120)"/>
+  <use href="#gypso" transform="translate(120,176) scale(.9)"/>
+  <use href="#gypso" transform="translate(212,74) scale(.8)"/>
+  <use href="#gypso" transform="translate(66,110) scale(.75)"/>
+</svg>
+<svg class="corner br" viewBox="0 0 330 330" fill="none" aria-hidden="true">
+  <path d="M-10 96 C 66 90, 130 64, 162 -10" stroke="#B08D3E" stroke-width="1.6" opacity=".8"/>
+  <path d="M-10 128 C 86 118, 160 76, 198 -10" stroke="#D6BC7A" stroke-width="1.2" opacity=".7"/>
+  <use href="#leaf" transform="translate(118,114) rotate(38) scale(1.1)"/>
+  <use href="#leaf" transform="translate(50,148) rotate(74) scale(.95)"/>
+  <use href="#leaf" transform="translate(156,50) rotate(12) scale(.85)"/>
+  <use href="#rose" transform="translate(24,24) scale(1)"/>
+  <use href="#rose" transform="translate(120,6) scale(.55)"/>
+  <use href="#rose" transform="translate(6,126) scale(.52)"/>
+  <use href="#goldbloom" transform="translate(136,84) scale(.46)"/>
+  <use href="#bud" transform="translate(190,44) rotate(30)"/>
+  <use href="#gypso" transform="translate(172,116)"/>
+  <use href="#gypso" transform="translate(114,170) scale(.85)"/>
+</svg>
+<svg class="corner tr" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+  <path d="M-8 66 C 46 60, 92 42, 114 -8" stroke="#B08D3E" stroke-width="1.3" opacity=".7"/>
+  <path d="M-8 92 C 60 82, 112 52, 140 -8" stroke="#D6BC7A" stroke-width="1" opacity=".6"/>
+  <use href="#leaf" transform="translate(84,78) rotate(40) scale(.85)"/>
+  <use href="#leaf" transform="translate(30,104) rotate(78) scale(.7)"/>
+  <use href="#rose" transform="translate(12,12) scale(.68)"/>
+  <use href="#goldbloom" transform="translate(84,26) scale(.4)"/>
+  <use href="#bud" transform="translate(118,64) rotate(36)"/>
+  <use href="#gypso" transform="translate(112,104) scale(.8)"/>
+  <use href="#gypso" transform="translate(56,132) scale(.7)"/>
+</svg>
+<svg class="corner bl" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+  <path d="M-8 66 C 46 60, 92 42, 114 -8" stroke="#B08D3E" stroke-width="1.3" opacity=".7"/>
+  <path d="M-8 92 C 60 82, 112 52, 140 -8" stroke="#D6BC7A" stroke-width="1" opacity=".6"/>
+  <use href="#leaf" transform="translate(84,78) rotate(40) scale(.85)"/>
+  <use href="#leaf" transform="translate(30,104) rotate(78) scale(.7)"/>
+  <use href="#rose" transform="translate(12,12) scale(.68)"/>
+  <use href="#goldbloom" transform="translate(84,26) scale(.4)"/>
+  <use href="#bud" transform="translate(118,64) rotate(36)"/>
+  <use href="#gypso" transform="translate(112,104) scale(.8)"/>
+</svg>
+
+<main class="page">
+  <div class="card">
+
+    <header class="reveal">
+      <!-- цветочная гирлянда над заголовком -->
+      <svg class="garland" viewBox="0 0 460 112" fill="none" aria-hidden="true">
+        <path d="M18 84 Q 230 26 442 84" stroke="#B08D3E" stroke-width="1.2" opacity=".65"/>
+        <path d="M34 92 Q 230 42 426 92" stroke="#D6BC7A" stroke-width=".9" opacity=".55"/>
+        <use href="#leaf" transform="translate(112,58) rotate(-16) scale(.72)"/>
+        <use href="#leaf" transform="translate(318,38) rotate(196) scale(.72)"/>
+        <use href="#leaf" transform="translate(58,74) rotate(-8) scale(.6)"/>
+        <use href="#leaf" transform="translate(374,58) rotate(188) scale(.6)"/>
+        <use href="#leaf" transform="translate(176,42) rotate(-24) scale(.55)"/>
+        <use href="#leaf" transform="translate(258,30) rotate(204) scale(.55)"/>
+        <use href="#rose" transform="translate(192,14) scale(.78)"/>
+        <use href="#rose" transform="translate(96,34) scale(.46)"/>
+        <use href="#rose" transform="translate(322,34) scale(.46)"/>
+        <use href="#goldbloom" transform="translate(148,44) scale(.36)"/>
+        <use href="#goldbloom" transform="translate(276,44) scale(.36)"/>
+        <use href="#bud" transform="translate(66,52) rotate(-24) scale(.8)"/>
+        <use href="#bud" transform="translate(378,44) rotate(204) scale(.8)"/>
+        <use href="#gypso" transform="translate(130,72) scale(.7)"/>
+        <use href="#gypso" transform="translate(310,68) scale(.7)"/>
+        <use href="#gypso" transform="translate(230,86) scale(.6)"/>
+        <use href="#gypso" transform="translate(46,86) scale(.55)"/>
+        <use href="#gypso" transform="translate(408,80) scale(.55)"/>
+      </svg>
+      <h1 class="eyebrow">Құрметті</h1>
+      <p class="script subtitle">туыстар мен қадірлі қонақтар!</p>
+      <div class="divider" aria-hidden="true">
+        <span class="line"></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#6E1D2C"><path d="M12 21s-7.5-4.9-9.8-9.2C.6 8.6 2.5 5 6 5c2.1 0 3.6 1.2 4.5 2.6l1.5 2.2 1.5-2.2C14.4 6.2 15.9 5 18 5c3.5 0 5.4 3.6 3.8 6.8C19.5 16.1 12 21 12 21z"/></svg>
+        <span class="line"></span>
+      </div>
+    </header>
+
+    <section class="reveal">
+      <p class="name-line">
+        Сіздерді аяулы <span class="name">Елимес</span> анамыздың<br>
+        мерейлі 80 жасқа толуына арналған
+      </p>
+      <span class="invite-word">мерейтойына</span>
+      <p class="shout">шақырамыз!</p>
+    </section>
+
+    <section class="reveal">
+      <div class="big80" aria-label="80 жас мерейтойына">
+        <svg class="bloom80 l" viewBox="0 0 100 100" aria-hidden="true"><use href="#rose"/></svg>
+        <span class="num80">80</span>
+        <span class="zhas">жас<small>мерейтойына</small></span>
+        <svg class="bloom80 r" viewBox="0 0 100 100" aria-hidden="true"><use href="#goldbloom"/></svg>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <p class="body-text">
+        Анамыздың ғибратқа толы ғұмыры мен ақ жүрегінің жылуын
+        бірге атап өтіп, қуанышымызға ортақ болуға шақырамыз.
+      </p>
+      <p class="body-text">
+        Сіздердің ақ тілектеріңіз бен жылы лебіздеріңіз мерекеміздің
+        сәнін келтіріп, қуанышымызды еселей түспек.
+      </p>
+      <div class="divider" aria-hidden="true">
+        <span class="line"></span>
+        <svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><use href="#rose"/></svg>
+        <span class="line"></span>
+      </div>
+    </section>
+
+    <section class="reveal" aria-label="Мерекеге дейінгі уақыт">
+      <p class="count-label">Мерекеге дейін</p>
+      <div class="countdown" id="countdown">
+        <div class="count-cell"><b id="cd-d">--</b><span>күн</span></div>
+        <div class="count-cell"><b id="cd-h">--</b><span>сағат</span></div>
+        <div class="count-cell"><b id="cd-m">--</b><span>минут</span></div>
+        <div class="count-cell"><b id="cd-s">--</b><span>секунд</span></div>
+      </div>
+    </section>
+
+    <div class="divider reveal" aria-hidden="true">
+      <span class="line"></span>
+      <svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><use href="#goldbloom"/></svg>
+      <span class="line"></span>
+    </div>
+
+    <section class="details reveal">
+      <div class="detail">
+        <div class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        </div>
+        <div>
+          <div class="lbl">Күні</div>
+          <div class="val">19 шілде 2026 жыл</div>
+        </div>
+      </div>
+      <div class="detail">
+        <div class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        </div>
+        <div>
+          <div class="lbl">Уақыты</div>
+          <div class="val">14:00</div>
+        </div>
+      </div>
+      <div class="detail">
+        <div class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 1 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        </div>
+        <div>
+          <div class="lbl">Өтетін орны</div>
+          <div class="val">El Plaza мейрамханасы</div>
+          <div class="sub">Астана қ., пр. Богенбай батыра, 27</div>
+          <a class="map-link" target="_blank" rel="noopener"
+             href="https://maps.google.com/?q=El+Plaza,+%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0,+%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82+%D0%91%D0%BE%D0%B3%D0%B5%D0%BD%D0%B1%D0%B0%D0%B9+%D0%B1%D0%B0%D1%82%D1%8B%D1%80%D0%B0+27">
+            Картадан қарау
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="medallion-wrap">
+        <svg class="sprig left" viewBox="0 0 120 210" fill="none" aria-hidden="true">
+          <path d="M96 202 C 66 156, 52 110, 60 44" stroke="#8FA06C" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>
+          <use href="#leaf" transform="translate(58,120) rotate(-42) scale(.8)"/>
+          <use href="#leaf" transform="translate(70,160) rotate(24) scale(.7)"/>
+          <use href="#leaf" transform="translate(48,80) rotate(-60) scale(.65)"/>
+          <use href="#rose" transform="translate(26,6) scale(.62)"/>
+          <use href="#bud" transform="translate(76,64) rotate(30) scale(.9)"/>
+          <use href="#goldbloom" transform="translate(58,138) scale(.34)"/>
+          <use href="#gypso" transform="translate(88,104) scale(.8)"/>
+          <use href="#gypso" transform="translate(50,178) scale(.7)"/>
+        </svg>
+        <div class="medallion">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#B08D3E" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.8-9.2C.6 8.6 2.5 5 6 5c2.1 0 3.6 1.2 4.5 2.6l1.5 2.2 1.5-2.2C14.4 6.2 15.9 5 18 5c3.5 0 5.4 3.6 3.8 6.8C19.5 16.1 12 21 12 21z"/></svg>
+          <p>Ана — өмірдің шуақты нұры, мейірімнің мәңгілік бастауы.</p>
+        </div>
+        <svg class="sprig right" viewBox="0 0 120 210" fill="none" aria-hidden="true">
+          <path d="M96 202 C 66 156, 52 110, 60 44" stroke="#8FA06C" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>
+          <use href="#leaf" transform="translate(58,120) rotate(-42) scale(.8)"/>
+          <use href="#leaf" transform="translate(70,160) rotate(24) scale(.7)"/>
+          <use href="#rose" transform="translate(26,6) scale(.62)"/>
+          <use href="#bud" transform="translate(76,64) rotate(30) scale(.9)"/>
+          <use href="#goldbloom" transform="translate(58,138) scale(.34)"/>
+          <use href="#gypso" transform="translate(88,104) scale(.8)"/>
+        </svg>
+      </div>
+    </section>
+
+    <footer class="footer reveal">
+      <p class="script">Құрметпен,</p>
+      <p class="from">отбасы атынан</p>
+      <!-- цветочная веточка в подвале -->
+      <svg class="footer-flowers" viewBox="0 0 340 70" fill="none" aria-hidden="true">
+        <path d="M20 48 Q 170 14 320 48" stroke="#B08D3E" stroke-width="1.1" opacity=".6"/>
+        <use href="#leaf" transform="translate(92,34) rotate(-14) scale(.55)"/>
+        <use href="#leaf" transform="translate(220,22) rotate(194) scale(.55)"/>
+        <use href="#rose" transform="translate(148,6) scale(.44)"/>
+        <use href="#goldbloom" transform="translate(106,18) scale(.28)"/>
+        <use href="#goldbloom" transform="translate(208,18) scale(.28)"/>
+        <use href="#bud" transform="translate(66,28) rotate(-20) scale(.7)"/>
+        <use href="#bud" transform="translate(262,20) rotate(200) scale(.7)"/>
+        <use href="#gypso" transform="translate(126,42) scale(.6)"/>
+        <use href="#gypso" transform="translate(216,40) scale(.6)"/>
+      </svg>
+    </footer>
+
+  </div>
+</main>
+
+<!-- music -->
+<div class="music-hint" id="musicHint">әуенді қосыңыз</div>
+<button class="music-btn" id="musicBtn" aria-label="Әуенді қосу / өшіру" aria-pressed="false">
+  <svg id="icPlay" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>
+  </svg>
+  <svg id="icPause" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" style="display:none">
+    <path d="M9 6v12M15 6v12"/>
+  </svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- petals & sparkles ---------- */
+  if(!reduced){
+    var layer = document.getElementById("petals");
+    for(var i=0;i<24;i++){
+      var p=document.createElement("div");
+      p.className="petal";
+      var s=10+Math.random()*13;
+      p.style.width=s+"px"; p.style.height=s+"px";
+      p.style.left=Math.random()*100+"vw";
+      p.style.animationDuration=(11+Math.random()*12)+"s";
+      p.style.animationDelay=(-Math.random()*20)+"s";
+      layer.appendChild(p);
+    }
+    for(var j=0;j<26;j++){
+      var sp=document.createElement("div");
+      sp.className="sparkle";
+      sp.style.left=Math.random()*100+"vw";
+      sp.style.top=Math.random()*100+"vh";
+      sp.style.animationDelay=(Math.random()*3.4)+"s";
+      layer.appendChild(sp);
+    }
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  var items=document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window && !reduced){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("shown"); io.unobserve(e.target);} });
+    },{threshold:.12});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add("shown"); });
+  }
+
+  /* ---------- countdown (Astana UTC+5) ---------- */
+  var target=new Date("2026-07-19T14:00:00+05:00").getTime();
+  var $d=document.getElementById("cd-d"),$h=document.getElementById("cd-h"),
+      $m=document.getElementById("cd-m"),$s=document.getElementById("cd-s");
+  function pad(n){return n<10?"0"+n:""+n}
+  function tick(){
+    var diff=target-Date.now();
+    if(diff<=0){
+      document.getElementById("countdown").innerHTML=
+        '<div class="count-cell" style="min-width:auto;padding:16px 26px"><b style="font-size:1.6rem">Мереке басталды! 🎉</b></div>';
+      clearInterval(tm); return;
+    }
+    $d.textContent=Math.floor(diff/864e5);
+    $h.textContent=pad(Math.floor(diff/36e5)%24);
+    $m.textContent=pad(Math.floor(diff/6e4)%60);
+    $s.textContent=pad(Math.floor(diff/1e3)%60);
+  }
+  var tm=setInterval(tick,1000); tick();
+
+  /* ---------- calm melody (Web Audio, pentatonic lullaby) ---------- */
+  var btn=document.getElementById("musicBtn"),
+      hint=document.getElementById("musicHint"),
+      icPlay=document.getElementById("icPlay"),
+      icPause=document.getElementById("icPause");
+  var ctx=null, master=null, playing=false, nextTime=0, step=0, timer=null;
+
+  // A-minor pentatonic phrase, gentle waltz feel. [midi, beats] (0 = rest)
+  var phrase=[
+    [69,1],[72,1],[74,1],  [76,2],[74,1],
+    [72,1],[69,1],[67,1],  [69,3],
+    [76,1],[79,1],[81,1],  [79,2],[76,1],
+    [74,1],[72,1],[74,1],  [69,3],
+    [67,1],[69,1],[72,1],  [74,2],[72,1],
+    [69,1],[67,1],[64,1],  [69,3],
+    [0,3]
+  ];
+  var BEAT=0.62;
+
+  function midiHz(m){return 440*Math.pow(2,(m-69)/12)}
+
+  function pluck(t,midi,vel,dur){
+    var o=ctx.createOscillator(), o2=ctx.createOscillator(), g=ctx.createGain();
+    o.type="triangle"; o2.type="sine";
+    o.frequency.value=midiHz(midi);
+    o2.frequency.value=midiHz(midi)*2;
+    var g2=ctx.createGain(); g2.gain.value=.18;
+    o.connect(g); o2.connect(g2); g2.connect(g);
+    g.gain.setValueAtTime(0.0001,t);
+    g.gain.exponentialRampToValueAtTime(vel,t+.04);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+    g.connect(master);
+    o.start(t); o2.start(t);
+    o.stop(t+dur+.1); o2.stop(t+dur+.1);
+  }
+  function drone(t,dur){
+    var o=ctx.createOscillator(), g=ctx.createGain();
+    o.type="sine"; o.frequency.value=midiHz(45); // A2
+    g.gain.setValueAtTime(0.0001,t);
+    g.gain.linearRampToValueAtTime(.035,t+1.2);
+    g.gain.linearRampToValueAtTime(0.0001,t+dur);
+    o.connect(g); g.connect(master);
+    o.start(t); o.stop(t+dur+.2);
+  }
+
+  function schedule(){
+    if(!playing) return;
+    while(nextTime < ctx.currentTime + 1.2){
+      var n=phrase[step%phrase.length];
+      if(step%phrase.length===0) drone(nextTime, phrase.length*BEAT*0.9);
+      if(n[0]>0) pluck(nextTime, n[0], .16, n[1]*BEAT*1.7);
+      nextTime += n[1]*BEAT;
+      step++;
+    }
+    timer=setTimeout(schedule,180);
+  }
+
+  function startMusic(){
+    if(!ctx){
+      ctx=new (window.AudioContext||window.webkitAudioContext)();
+      master=ctx.createGain(); master.gain.value=.5;
+      var delay=ctx.createDelay(); delay.delayTime.value=.42;
+      var fb=ctx.createGain(); fb.gain.value=.3;
+      var wet=ctx.createGain(); wet.gain.value=.28;
+      master.connect(ctx.destination);
+      master.connect(delay); delay.connect(fb); fb.connect(delay);
+      delay.connect(wet); wet.connect(ctx.destination);
+    }
+    if(ctx.state==="suspended") ctx.resume();
+    playing=true; nextTime=ctx.currentTime+.1; step=0;
+    schedule();
+  }
+  function stopMusic(){
+    playing=false;
+    if(timer) clearTimeout(timer);
+    if(ctx) ctx.suspend();
+  }
+
+  btn.addEventListener("click",function(){
+    if(hint){hint.remove();hint=null;}
+    if(playing){
+      stopMusic();
+      btn.classList.remove("playing");
+      btn.setAttribute("aria-pressed","false");
+      icPlay.style.display=""; icPause.style.display="none";
+    }else{
+      startMusic();
+      btn.classList.add("playing");
+      btn.setAttribute("aria-pressed","true");
+      icPlay.style.display="none"; icPause.style.display="";
+    }
+  });
+})();
+</script>
+</body>
+</html>
